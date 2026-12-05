@@ -1,4 +1,4 @@
-github.com/looprig/core v0.13.3 h1:U61IIO0ohGBYcU99L9vO+lrwisakw0VNKB8l8nEPe1w=
-github.com/looprig/core v0.13.3/go.mod h1:HuOG5Y6c4wn4CLjcbLzLohBH/g5vpxYO32ZimsFqeqM=
-github.com/looprig/storage v0.9.2 h1:7CUajtz42tKQA4K/LeKSldO9DdQtxe8d+tJYzk5RJCg=
-github.com/looprig/storage v0.9.2/go.mod h1:N77f9MXGC+xxB73uIBKS0OdZAxBgOnnJYV8FKNvBrXk=
+github.com/looprig/core v0.13.4 h1:XkLVFI3GDxIdAaxW7vgotQE6bkGivoyBJPHs6OBavMQ=
+github.com/looprig/core v0.13.4/go.mod h1:UIjw3h94gVYvWrd83kTUHIb+PKlsHZ9FIawYQxCHQEw=
+github.com/looprig/storage v0.9.3 h1:cAX5IySqOxa4UP9oze4Tth3PkwrLpFUhIds202gHkD4=
+github.com/looprig/storage v0.9.3/go.mod h1:ZGsn5I/leRABhxCHKH3qLouPKMD/Gp+zCPNuYzMfpLE=
